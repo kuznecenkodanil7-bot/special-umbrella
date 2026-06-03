@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "creepypasta",
+  "version": "${version}",
+  "name": "Full Creepypasta",
+  "description": "A progressive horror creepypasta Fabric mod with stalker entity, nightmare dimension, screamers and world corruption.",
+  "authors": ["Luis Marcelo", "ChatGPT"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/creepypasta/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.luismarcelo.creepypasta.CreepyPastaMod"],
+    "client": ["com.luismarcelo.creepypasta.client.CreepyPastaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

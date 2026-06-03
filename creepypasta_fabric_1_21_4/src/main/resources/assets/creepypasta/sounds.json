@@ -1,0 +1,20 @@
+{
+  "scream": {
+    "subtitle": "subtitles.creepypasta.scream",
+    "sounds": [
+      { "name": "creepypasta:scream", "stream": false }
+    ]
+  },
+  "breath": {
+    "subtitle": "subtitles.creepypasta.breath",
+    "sounds": [
+      { "name": "creepypasta:breath", "stream": false }
+    ]
+  },
+  "presence": {
+    "subtitle": "subtitles.creepypasta.presence",
+    "sounds": [
+      { "name": "creepypasta:presence", "stream": false }
+    ]
+  }
+}

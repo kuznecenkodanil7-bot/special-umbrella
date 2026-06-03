@@ -1,0 +1,18 @@
+{
+  "type": "creepypasta:nightmare",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "creepypasta:dead_forest",
+      "layers": [
+        { "height": 1, "block": "minecraft:bedrock" },
+        { "height": 48, "block": "minecraft:deepslate" },
+        { "height": 5, "block": "minecraft:blackstone" },
+        { "height": 1, "block": "minecraft:soul_soil" }
+      ],
+      "lakes": false,
+      "features": false,
+      "structure_overrides": []
+    }
+  }
+}
